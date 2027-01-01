@@ -18,11 +18,11 @@
   <img src="https://img.shields.io/badge/Zod-3E67B1?logo=zod&logoColor=white" alt="Zod">
 </p>
 
-![Vetia patient list](./public/img/main.webp)
+![Vetia patient list](./public/main.webp)
 
 | Form validation | Dark theme | Mobile |
 | --- | --- | --- |
-| ![New patient form with validation errors](./public/img/form.webp) | ![Dark theme](./public/img/dark.webp) | ![Mobile view](./public/img/mobile.webp) |
+| ![New patient form with validation errors](./public/form.webp) | ![Dark theme](./public/dark.webp) | ![Mobile view](./public/mobile.webp) |
 
 ## About
 
