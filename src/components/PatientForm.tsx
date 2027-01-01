@@ -108,7 +108,7 @@ export function PatientForm() {
                 render={
                 <Button
                     aria-label="New patient"
-                    className="cursor-pointer gap-2 font-semibold dark:text-zinc-50"
+                    className="w-full sm:w-auto cursor-pointer gap-2 font-semibold dark:text-zinc-50"
                 >
                     <Plus size="5" />
                     <span>New patient</span>

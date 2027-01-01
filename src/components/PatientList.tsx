@@ -66,7 +66,7 @@ export default function PatientList() {
                     </p>
                 </div>
 
-                <div className="flex items-center gap-2">
+                <div className="flex flex-col md:flex-row items-center gap-2">
                     <div className="grid w-full grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center lg:w-auto lg:justify-end">
                         {/* Search */}
                         <div className="relative col-span-2 sm:w-64">
