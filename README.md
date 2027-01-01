@@ -40,17 +40,6 @@ This is a front-end demo. Patients are saved only in your browser, and the navig
 - Saves patients and the theme in `localStorage`.
 - Light and dark themes, responsive layout.
 
-## Run it locally
-
-You need Node.js `^20.19.0` or `>=22.12.0`.
-
-```bash
-git clone https://github.com/softXcruz/vetia-admin.git
-cd vetia-admin
-npm install
-npm run dev
-```
-
 ## Stack
 
 - React 19 and TypeScript
@@ -74,4 +63,4 @@ npm run dev
 
 ## Credits
 
-Built by [softXcruz](https://github.com/softXcruz). Patients and owners shown in the screenshots are fictional.
+Built by softXcruz. Products and prices are fictional.
